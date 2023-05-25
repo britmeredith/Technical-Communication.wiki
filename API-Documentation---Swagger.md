@@ -1,0 +1,1 @@
+This is an example of API documentation using Swagger.
